@@ -1,0 +1,31 @@
+{
+  "channel_id": "C_TEST_002",
+  "thread_ts": "1700000002.000100",
+  "messages": [
+    {
+      "index": 0,
+      "author_label": "P1",
+      "text": "Two options for the caching layer: Option A — Redis with TTL-based invalidation, simple and battle-tested.",
+      "ts": "1700000002.000100",
+      "reactions": [{"emoji": "thumbsup", "count": 4}],
+      "is_reply": false
+    },
+    {
+      "index": 1,
+      "author_label": "P2",
+      "text": "Option B — in-memory LRU cache in the app process. Zero network hop, lowest latency.",
+      "ts": "1700000002.000200",
+      "reactions": [{"emoji": "thumbsup", "count": 1}],
+      "is_reply": true
+    },
+    {
+      "index": 2,
+      "author_label": "P3",
+      "text": "Redis wins for us — we have 3 app instances, shared cache is essential. Option B breaks on scale.",
+      "ts": "1700000002.000300",
+      "reactions": [{"emoji": "thumbsup", "count": 5}, {"emoji": "+1", "count": 3}],
+      "is_reply": true
+    }
+  ],
+  "author_map": {"P1": "U_A", "P2": "U_B", "P3": "U_C"}
+}

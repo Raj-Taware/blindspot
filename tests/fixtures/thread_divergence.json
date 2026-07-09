@@ -1,0 +1,47 @@
+{
+  "channel_id": "C_TEST_001",
+  "thread_ts": "1700000001.000100",
+  "messages": [
+    {
+      "index": 0,
+      "author_label": "P1",
+      "text": "We need to pick an architecture for the new payments service. I've been doing this 12 years and monolith-first is the right call — fast to ship, easy to debug.",
+      "ts": "1700000001.000100",
+      "reactions": [{"emoji": "thumbsup", "count": 8}, {"emoji": "fire", "count": 3}],
+      "is_reply": false
+    },
+    {
+      "index": 1,
+      "author_label": "P2",
+      "text": "Option B: service-per-domain from day one. More work upfront but scales without rewrites.",
+      "ts": "1700000001.000200",
+      "reactions": [{"emoji": "thumbsup", "count": 2}],
+      "is_reply": true
+    },
+    {
+      "index": 2,
+      "author_label": "P3",
+      "text": "What about a modular monolith with clean domain boundaries — best of both. Low latency, independently deployable later.",
+      "ts": "1700000001.000300",
+      "reactions": [{"emoji": "thumbsup", "count": 1}],
+      "is_reply": true
+    },
+    {
+      "index": 3,
+      "author_label": "P4",
+      "text": "+1 to P1's approach, proven track record speaks for itself.",
+      "ts": "1700000001.000400",
+      "reactions": [{"emoji": "thumbsup", "count": 5}],
+      "is_reply": true
+    },
+    {
+      "index": 4,
+      "author_label": "P5",
+      "text": "Agreed with the monolith approach.",
+      "ts": "1700000001.000500",
+      "reactions": [],
+      "is_reply": true
+    }
+  ],
+  "author_map": {"P1": "U_SENIOR", "P2": "U_MID", "P3": "U_QUIET", "P4": "U_FOLLOWER1", "P5": "U_FOLLOWER2"}
+}
